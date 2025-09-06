@@ -1,0 +1,8 @@
+packaging
+pandas
+rdt==0.5.3
+seaborn
+matplotlib
+statsmodels
+networkx
+scikit-learn

@@ -1,0 +1,28 @@
+Graph Nodes:
+cc;AY;AQ;age;inj_part;RepDel;Pay00;Pay01;Pay02;Pay03;Pay04;Pay05;Pay06;Pay07;Pay08;Pay09;Pay10;Pay11;Open00;Open01;Open02;Open03;Open04;Open05;Open06;Open07;Open08;Open09;Open10;Open11
+
+Graph Edges:
+1. cc --> RepDel
+2. AY --> RepDel
+3. AQ --> RepDel
+4. age --> RepDel
+5. inj_part --> RepDel
+
+6. cc --> Pay00
+7. AY --> Pay00
+8. AQ --> Pay00
+9. age --> Pay00
+10. inj_part --> Pay00
+11. RepDel --> Pay00
+
+12. cc --> Open00
+13. AY --> Open00
+14. AQ --> Open00
+15. age --> Open00
+16. inj_part --> Open00
+17. RepDel --> Open00
+
+
+
+
+
