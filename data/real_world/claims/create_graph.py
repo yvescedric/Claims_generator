@@ -1,3 +1,5 @@
+# helper function to easily make the
+
 def write_causal_connections(xx, filename):
     if xx < 0 or xx > 11:
         print("Please enter a valid number from 00 to 11.")

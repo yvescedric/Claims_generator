@@ -28,13 +28,7 @@ def main():
     # device = 'mps:0'
     # device = 'cuda'
     print(device)
-    exp_name = 'CausalTGAN_runs_new_3_{}'.format(args.data_name)
-    # TODO: overwrite this
-    # 35 was good, 36 also I think (higher) (root 4)
-    # 37 nog proberen, was root 5, slecht
-    # 41+: cumsum
-    # vanaf 56 nieuw
-    exp_name = 'new66'
+    exp_name = 'Generator'.format(args.data_name)
     this_run_folder = create_folder_for_run(args.runs_folder, exp_name)
 
     # added
